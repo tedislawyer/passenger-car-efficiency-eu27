@@ -65,7 +65,7 @@ The two ADAC results come from separate tests, not a simultaneous head-to-head c
 
 ## Before submission
 
-- The author reports that all notebook cells ran successfully and both charts displayed. Save the executed notebook with outputs, then review the rendered English text, equations, units, source links and interpretation.
+- After the analytical-bounds revision, all notebook cells were run in Google Colab without errors and both charts displayed. Keep the executed notebook with its outputs in the repository.
 - Confirm applicable legal and source-reuse requirements and complete the self-assessment after testing.
 - Host the project in a GitHub repository and ensure its history contains at least 10 meaningful commits, as required by the course guidelines. The commit history must document genuine project work; do not fabricate commits.
 - Submit the repository link within the assigned term.
