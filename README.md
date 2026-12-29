@@ -20,13 +20,16 @@ Open the [project notebook](corolla-octavia-bulgaria.ipynb) in Jupyter and run *
 
 ## Reproduce the notebook
 
-Use Python 3.10 or later. Install the dependencies in a terminal:
+### Google Colab (recommended)
 
-```bash
-python -m pip install pandas matplotlib ipykernel jupyter
-```
+[Open the project notebook in Google Colab](https://colab.research.google.com/github/tedislawyer/passenger-car-efficiency-eu27/blob/main/corolla-octavia-bulgaria.ipynb). Connect to a runtime, then select **Runtime → Run all**. The notebook uses a dated Eurostat data snapshot, so it does not need to connect to the Eurostat API to run.
 
-Start Jupyter, open the notebook, select a Python 3 kernel, and run every cell from a fresh kernel. The Eurostat data are stored as a dated snapshot, so the calculations and charts do not require an internet connection. If refreshing the snapshot, update the values, observation status flags, retrieval date and API update timestamp together.
+### Local Jupyter
+
+Use Python 3.10 or later. Install the dependencies with `python -m pip install pandas matplotlib ipykernel jupyter`, then open the notebook, select a Python 3 kernel and run all cells from a fresh kernel.
+
+If you refresh the Eurostat snapshot, update the values, status flags, retrieval date and API update timestamp together.
+
 
 ## Data and sources
 
