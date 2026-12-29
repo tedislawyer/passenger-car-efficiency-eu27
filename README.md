@@ -6,6 +6,13 @@ This project examines passenger-car efficiency and CO₂ at two distinct, comple
 2. A descriptive trend in average type-approval CO₂ emissions from newly registered passenger cars in the EU-27, using Eurostat dataset `sdg_13_31`.
 
 These analyses are intentionally kept separate. The EU-wide aggregate is not matched to either ADAC vehicle and is not used to predict either car's consumption or emissions.
+## Key findings
+
+- In the urban-oriented hypothetical scenario, estimated consumption is 4.12 L/100 km for the Corolla and 5.90 L/100 km for the Octavia — a modelled difference of 1.78 L/100 km.
+- In the motorway-oriented hypothetical scenario, estimates are 6.04 and 6.38 L/100 km, respectively — a modelled difference of 0.34 L/100 km.
+- Eurostat's EU-27 type-approval series decreases from 157.5 g CO₂/km in 2007 to 98.3 g CO₂/km in 2025 (provisional), a descriptive change of 37.6%. The NEDC/WLTP transition and provisional status should be considered when interpreting this trend.
+
+These findings describe different populations and measurements; the EU-wide trend is not evidence about the emissions of either tested car.
 
 ## Main deliverable
 
