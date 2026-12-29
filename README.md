@@ -60,6 +60,8 @@ The notebook records the API check date, update timestamp, selected filters and 
 ## Scope and limitations
 
 The driving-distance shares are illustrative scenarios, not measured or representative EU driving patterns. ADAC values refer to the exact tested configurations and test conditions. The EU-27 series describes newly registered passenger cars as an aggregate; it cannot establish the emissions, registrations or market share of the two tested trims. The project makes no causal claim linking the car comparison to the EU-wide trend.
+The two ADAC results come from separate tests, not a simultaneous head-to-head comparison; interpret their difference as a comparison of reported test figures, not as a guarantee of real-world consumption for every driver.
+
 
 ## Before submission
 
