@@ -1,0 +1,42 @@
+# Passenger-car efficiency and CO₂: two cars and the EU-27 trend
+
+This project examines passenger-car efficiency and CO₂ at two distinct, complementary levels:
+
+1. A hypothetical distance-weighted fuel-consumption comparison of two exact estate-car configurations, using ADAC Ecotest mode measurements.
+2. A descriptive trend in average type-approval CO₂ emissions from newly registered passenger cars in the EU-27, using Eurostat dataset `sdg_13_31`.
+
+These analyses are intentionally kept separate. The EU-wide aggregate is not matched to either ADAC vehicle and is not used to predict either car's consumption or emissions.
+
+## Main deliverable
+
+Open the [project notebook](corolla-octavia-bulgaria.ipynb) in Jupyter and run **Restart Kernel and Run All**. This relative link works when the README and notebook are saved in the same folder (for example, in the GitHub repository). A README is a description file; it does not itself launch Jupyter or connect to GitHub. The notebook contains the analysis, mathematical model, Python code, validation checks, charts, interpretation, limitations, source references and provisional self-assessment.
+
+## Reproduce the notebook
+
+Use Python 3.10 or later. Install the dependencies in a terminal:
+
+```bash
+python -m pip install pandas matplotlib ipykernel jupyter
+```
+
+Start Jupyter, open the notebook, select a Python 3 kernel, and run every cell from a fresh kernel. The Eurostat data are stored as a dated snapshot, so the calculations and charts do not require an internet connection. If refreshing the snapshot, update the values, observation status flags, retrieval date and API update timestamp together.
+
+## Data and sources
+
+- **ADAC Ecotest:** [Toyota Corolla Touring Sports 1.8 Hybrid Team Deutschland, test AT6301](https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6301-toyota-corolla-touring-sports-18-hybrid-team-deutschland/toyota-corolla-touring-sports-18-hybrid-team-deutschland.pdf)
+- **ADAC Ecotest:** [Škoda Octavia Combi 1.5 TSI ACT mHEV Selection DSG, test AT6469](https://assets.adac.de/image/upload/Autodatenbank/Autotest/at6469-skoda-octavia-combi-15-tsi-act-mhev-selection-dsg/skoda-octavia-combi-15-tsi-act-mhev-selection-dsg.pdf)
+- **Eurostat:** [Dataset `sdg_13_31`, Average CO₂ emissions per km from new passenger cars](https://ec.europa.eu/eurostat/databrowser/view/sdg_13_31/default/table?lang=en)
+- **Eurostat API query used for the snapshot:** [annual EU-27 values in g/km](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_13_31?lang=en&freq=A&geo=EU27_2020&unit=G_KM)
+
+The notebook records the API check date, update timestamp, selected filters and status flags, and explains the NEDC/WLTP comparability issue. The latest observation in this snapshot is provisional. The Eurostat indicator is based on type approval and may differ from real-world emissions.
+
+## Scope and limitations
+
+The driving-distance shares are illustrative scenarios, not measured or representative EU driving patterns. ADAC values refer to the exact tested configurations and test conditions. The EU-27 series describes newly registered passenger cars as an aggregate; it cannot establish the emissions, registrations or market share of the two tested trims. The project makes no causal claim linking the car comparison to the EU-wide trend.
+
+## Before submission
+
+- The author reports that all notebook cells ran successfully and both charts displayed. Save the executed notebook with outputs, then review the rendered English text, equations, units, source links and interpretation.
+- Confirm applicable legal and source-reuse requirements and complete the self-assessment after testing.
+- Host the project in a GitHub repository and ensure its history contains at least 10 meaningful commits, as required by the course guidelines. The commit history must document genuine project work; do not fabricate commits.
+- Submit the repository link within the assigned term.
