@@ -18,6 +18,20 @@ These findings describe different populations and measurements; the EU-wide tren
 
 Open the [project notebook](corolla-octavia-bulgaria.ipynb) in Jupyter and run **Restart Kernel and Run All**. This relative link works when the README and notebook are saved in the same folder (for example, in the GitHub repository). A README is a description file; it does not itself launch Jupyter or connect to GitHub. The notebook contains the analysis, mathematical model, Python code, validation checks, charts, interpretation, limitations, source references and provisional self-assessment.
 
+## Scenario model and analytical bounds
+
+The scenario model combines ADAC's mode-specific fuel-consumption figures using the shares of distance driven in urban, rural, and motorway conditions. Let `u`, `r`, and `m` denote these shares, with `u + r + m = 1`.
+
+For the reported ADAC figures, the modelled Octavia–Corolla difference is:
+
+`Delta C = 2.4u + 0.5r` L/100 km.
+
+If `alpha` is the share of non-motorway distance driven in urban conditions, then `u = alpha * (1 - m)` and `r = (1 - alpha) * (1 - m)`, where `0 <= alpha <= 1`. Substituting gives:
+
+`Delta C = (1 - m) * (0.5 + 1.9 * alpha)`.
+
+The modelled difference ranges from 0 L/100 km for an all-motorway profile to 2.4 L/100 km for an all-urban profile; an all-rural profile gives 0.5 L/100 km. These are bounds of the scenario model, not measured real-world outcomes.
+
 ## Reproduce the notebook
 
 ### Google Colab (recommended)
