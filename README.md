@@ -54,6 +54,9 @@ If you refresh the Eurostat snapshot, update the values, status flags, retrieval
 
 The notebook records the API check date, update timestamp, selected filters and status flags, and explains the NEDC/WLTP comparability issue. The latest observation in this snapshot is provisional. The Eurostat indicator is based on type approval and may differ from real-world emissions.
 
+- **Eurostat CO₂ series:** [Average CO₂ emissions per km from new passenger cars (dataset `sdg_13_31`)](https://ec.europa.eu/eurostat/databrowser/view/sdg_13_31/default/table?lang=en). The 2025 observation is provisional.
+- This EU-27 type-approval trend is analysed separately from the ADAC-based fuel-consumption scenario model.
+
 ## Scope and limitations
 
 The driving-distance shares are illustrative scenarios, not measured or representative EU driving patterns. ADAC values refer to the exact tested configurations and test conditions. The EU-27 series describes newly registered passenger cars as an aggregate; it cannot establish the emissions, registrations or market share of the two tested trims. The project makes no causal claim linking the car comparison to the EU-wide trend.
